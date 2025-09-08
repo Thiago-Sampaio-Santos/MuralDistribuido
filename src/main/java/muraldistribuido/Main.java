@@ -32,40 +32,55 @@ public class Main {
         Reconciliador reconciliador = new Reconciliador(nos);
         reconciliador.iniciarReconciliação();
 
-        // --- AUTENTICAÇÃO ---
+        // ==============================
+        // AUTENTICAÇÃO
+        // ==============================
+        System.out.println("\n=== TESTE DE AUTENTICAÇÃO ===");
         Autenticador autenticador = new Autenticador();
         Usuario thiago = autenticador.autenticar("Thiago", "1234"); // válido
-        Usuario Hildemar = autenticador.autenticar("Hildemar", "senhaerrada"); // inválido
+        Usuario hildemar = autenticador.autenticar("Hildemar", "senhaerrada"); // inválido
 
         Cliente clienteThiago = new Cliente(thiago, replicador);
-        Cliente clienteHildemar = new Cliente(Hildemar, replicador);
+        Cliente clienteHildemar = new Cliente(hildemar, replicador);
 
-        // --- ENVIO DE MENSAGEM INICIAL ---
+        // Thiago autenticado envia uma mensagem inicial de teste
+        clienteThiago.enviarMensagem("Mensagem de teste do Thiago (autenticado com sucesso).");
+
+        // Tentativas de Hildemar (falha esperada)
         clienteHildemar.enviarMensagem("Olá, sou Hildemar! Esta é a primeira mensagem.");
-        clienteHildemar.enviarMensagem("Eu não deveria conseguir postar!"); // falha esperada
+        clienteHildemar.enviarMensagem("Eu não deveria conseguir postar!");
 
         esperar(2000);
 
-        // --- SIMULAÇÃO DE FALHA ---
+        // ==============================
+        // SIMULAÇÃO DE FALHA
+        // ==============================
+        System.out.println("\n=== SIMULAÇÃO: QUEDA DO NÓ 2 ===");
         SimuladorFalhas.simularQueda(no2);
         clienteThiago.enviarMensagem("Segunda mensagem (nó2 caiu, não vai receber agora).");
 
         esperar(2000);
 
-        // --- RECUPERAÇÃO DO NÓ 2 ---
+        // ==============================
+        // RECUPERAÇÃO
+        // ==============================
+        System.out.println("\n=== RECUPERAÇÃO DO NÓ 2 ===");
         SimuladorFalhas.reconciliar(no2, nos);
 
         esperar(5000); // dá tempo do Reconciliador automático também agir
 
-        // --- LEITURA PÚBLICA ---
-        System.out.println("\n=== Leitura pública após falha e recuperação ===");
+        // ==============================
+        // LEITURA PÚBLICA
+        // ==============================
+        System.out.println("\n=== LEITURA PÚBLICA APÓS FALHA E RECUPERAÇÃO ===");
         LeitorMural leitor = new LeitorMural();
         leitor.ler(nos);
 
-        // --- ENCERRAR RECONCILIADOR ---
+        // ==============================
+        // ENCERRAMENTO
+        // ==============================
         reconciliador.pararReconciliação();
-
-        System.out.println("\n=== Execução concluída ===");
+        System.out.println("\n=== EXECUÇÃO CONCLUÍDA ===");
     }
 
     private static void esperar(int ms) {

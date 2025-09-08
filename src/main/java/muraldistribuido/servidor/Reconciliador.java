@@ -20,7 +20,7 @@ public class Reconciliador {
         scheduler.scheduleAtFixedRate(() -> {
             Log.registrar("[INFO] Executando reconciliação...");
             reconciliar(nos);
-        }, 0, 3000, TimeUnit.MILLISECONDS); // 3 segundos, pode usar Configuracao.TIMEOUT_RECONCILIACAO_MS
+        }, 0, 3000, TimeUnit.MILLISECONDS); 
     }
 
     public void pararReconciliação() {

@@ -1,0 +1,47 @@
+[2025-09-07 19:19:58] [SERVIDOR] Nó iniciado em 127.0.0.2:8081
+[2025-09-07 19:19:58] [INFO] Iniciando reconciliação automática
+[2025-09-07 19:19:58] [SERVIDOR] Nó iniciado em 127.0.0.1:8080
+[2025-09-07 19:19:58] [SERVIDOR] Nó iniciado em 127.0.0.3:8082
+[2025-09-07 19:19:58] [INFO] Executando reconciliação...
+[2025-09-07 19:19:58] [INFO] Reconciliação concluída
+[2025-09-07 19:19:59] [REPLICADOR] Mensagem enviada via socket para nó 127.0.0.1:8080
+[2025-09-07 19:19:59] [REPLICADOR] Mensagem enviada via socket para nó 127.0.0.2:8081
+[2025-09-07 19:19:59] [REPLICADOR] Mensagem enviada via socket para nó 127.0.0.3:8082
+[2025-09-07 19:19:59] [127.0.0.3:8082] Mensagem recebida: [2025-09-07T19:19:59.016013] Thiago: Mensagem de teste do Thiago (autenticado com sucesso).
+[2025-09-07 19:19:59] [127.0.0.1:8080] Mensagem recebida: [2025-09-07T19:19:59.009331900] Thiago: Mensagem de teste do Thiago (autenticado com sucesso).
+[2025-09-07 19:19:59] [127.0.0.2:8081] Mensagem recebida: [2025-09-07T19:19:59.013987800] Thiago: Mensagem de teste do Thiago (autenticado com sucesso).
+[2025-09-07 19:20:01] [FALHA] Nó 127.0.0.2:8081 foi desligado.
+[2025-09-07 19:20:01] [127.0.0.1:8080] Mensagem recebida: [2025-09-07T19:20:01.035055] Thiago: Segunda mensagem (nó2 caiu, não vai receber agora).
+[2025-09-07 19:20:01] [REPLICADOR] Mensagem enviada via socket para nó 127.0.0.1:8080
+[2025-09-07 19:20:01] [REPLICADOR] Nó 127.0.0.2:8081 está inativo. Mensagem não enviada.
+[2025-09-07 19:20:01] [REPLICADOR] Mensagem enviada via socket para nó 127.0.0.3:8082
+[2025-09-07 19:20:01] [127.0.0.3:8082] Mensagem recebida: [2025-09-07T19:20:01.041365600] Thiago: Segunda mensagem (nó2 caiu, não vai receber agora).
+[2025-09-07 19:20:01] [INFO] Executando reconciliação...
+[2025-09-07 19:20:01] [127.0.0.1:8080] Mensagem recebida: [2025-09-07T19:19:59.016013] Thiago: Mensagem de teste do Thiago (autenticado com sucesso).
+[2025-09-07 19:20:01] [RECONCILIACAO] Mensagem sincronizada com nó 127.0.0.1:8080
+[2025-09-07 19:20:01] [127.0.0.1:8080] Mensagem recebida: [2025-09-07T19:19:59.013987800] Thiago: Mensagem de teste do Thiago (autenticado com sucesso).
+[2025-09-07 19:20:01] [RECONCILIACAO] Mensagem sincronizada com nó 127.0.0.1:8080
+[2025-09-07 19:20:01] [127.0.0.1:8080] Mensagem recebida: [2025-09-07T19:20:01.041365600] Thiago: Segunda mensagem (nó2 caiu, não vai receber agora).
+[2025-09-07 19:20:01] [RECONCILIACAO] Mensagem sincronizada com nó 127.0.0.1:8080
+[2025-09-07 19:20:01] [127.0.0.2:8081] Mensagem recebida: [2025-09-07T19:19:59.016013] Thiago: Mensagem de teste do Thiago (autenticado com sucesso).
+[2025-09-07 19:20:01] [RECONCILIACAO] Mensagem sincronizada com nó 127.0.0.2:8081
+[2025-09-07 19:20:01] [127.0.0.2:8081] Mensagem recebida: [2025-09-07T19:19:59.009331900] Thiago: Mensagem de teste do Thiago (autenticado com sucesso).
+[2025-09-07 19:20:01] [RECONCILIACAO] Mensagem sincronizada com nó 127.0.0.2:8081
+[2025-09-07 19:20:01] [127.0.0.2:8081] Mensagem recebida: [2025-09-07T19:20:01.035055] Thiago: Segunda mensagem (nó2 caiu, não vai receber agora).
+[2025-09-07 19:20:01] [RECONCILIACAO] Mensagem sincronizada com nó 127.0.0.2:8081
+[2025-09-07 19:20:01] [127.0.0.2:8081] Mensagem recebida: [2025-09-07T19:20:01.041365600] Thiago: Segunda mensagem (nó2 caiu, não vai receber agora).
+[2025-09-07 19:20:01] [RECONCILIACAO] Mensagem sincronizada com nó 127.0.0.2:8081
+[2025-09-07 19:20:01] [127.0.0.3:8082] Mensagem recebida: [2025-09-07T19:19:59.009331900] Thiago: Mensagem de teste do Thiago (autenticado com sucesso).
+[2025-09-07 19:20:01] [RECONCILIACAO] Mensagem sincronizada com nó 127.0.0.3:8082
+[2025-09-07 19:20:01] [127.0.0.3:8082] Mensagem recebida: [2025-09-07T19:19:59.013987800] Thiago: Mensagem de teste do Thiago (autenticado com sucesso).
+[2025-09-07 19:20:01] [RECONCILIACAO] Mensagem sincronizada com nó 127.0.0.3:8082
+[2025-09-07 19:20:01] [127.0.0.3:8082] Mensagem recebida: [2025-09-07T19:20:01.035055] Thiago: Segunda mensagem (nó2 caiu, não vai receber agora).
+[2025-09-07 19:20:01] [RECONCILIACAO] Mensagem sincronizada com nó 127.0.0.3:8082
+[2025-09-07 19:20:01] [INFO] Reconciliação concluída
+[2025-09-07 19:20:03] [SERVIDOR] Nó iniciado em 127.0.0.2:8081
+[2025-09-07 19:20:03] [RECUPERACAO] Nó 127.0.0.2:8081 reiniciado.
+[2025-09-07 19:20:04] [INFO] Executando reconciliação...
+[2025-09-07 19:20:04] [INFO] Reconciliação concluída
+[2025-09-07 19:20:07] [INFO] Executando reconciliação...
+[2025-09-07 19:20:07] [INFO] Reconciliação concluída
+[2025-09-07 19:20:08] [INFO] Reconciliação encerrada.
